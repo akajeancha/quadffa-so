@@ -1,0 +1,6 @@
+*.o
+arena_server
+fighter_client
+.vscode/
+*.zip
+*.tar.gz
